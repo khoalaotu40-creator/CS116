@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Tập CS116",
+  "description": "Ứng dụng trắc nghiệm môn Lập trình Python cho Máy học",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
